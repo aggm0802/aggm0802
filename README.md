@@ -47,14 +47,6 @@ Projeto próprio de desenvolvimento web, demonstrando minha experiência na cria
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=aggm0802&show_icons=true&theme=dark&locale=pt-br)
-
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=aggm0802&layout=compact&theme=dark&locale=pt-br)
-
----
-
 ## 🌐 Site e portfólio
 
 [![Website](https://img.shields.io/badge/Meu_Site-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aggmlux.org/)
